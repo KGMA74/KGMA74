@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="./assets/banner.png" alt="Armel Kambou, Backend &amp; DevOps Engineer" width="100%" />
   <img src="https://capsule-render.vercel.app/api?type=waving&color=7f52ff&height=220&section=header&text=KGMA74&fontSize=72&animation=fadeIn&fontAlignY=35&desc=KAMBOU%20GOMBSON%20MODESTE%20ARMEL&descSize=20&descAlignY=60&theme=dark" width="100%" />
   <p>
     <a href="https://linkedin.com/in/ryuk74">
